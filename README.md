@@ -1,4 +1,4 @@
 # first-demo
-My first GIT repo.
+My first GIT repository.
 <br>
 Author-Aditi M (Student)
